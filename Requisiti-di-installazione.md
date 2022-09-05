@@ -8,7 +8,7 @@ L'applicazione può essere eseguita su PC con i seguenti **requisiti HW minimi**
 
 ## Requisiti consigliati della piattaforma
 
-L'applicazione può essere eseguita su PC con i seguenti** requisiti HW per goderne al massimo delle potenzialità**:
+L'applicazione può essere eseguita su PC con i seguenti **requisiti HW per goderne al massimo delle potenzialità**:
 - Processore: i3-540 o superiori
 - RAM: 4 GB per l’esecuzione
 - Hard Disk: 1,6 GB
